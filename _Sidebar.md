@@ -1,3 +1,6 @@
-
-*    [xNULL Community](http://www.x-null.net/forums/forum.php)  
-*    [AAAA Community](http://www.mohaaaa.co.uk/forums/)
+*    [Medal of Honor Reborn MasterServer](http://mohreborn.com/)
+*    [xNULL](http://www.x-null.net/forums/forum.php)  
+*    [AAAA](http://www.mohaaaa.co.uk/forums/)
+*    [ModTheater](http://www.modtheater.com/)
+*    [The Rjukan project.](http://gronnevik.se/rjukan/)
+*    [MoHAAS.NET](https://www.mohaas.net/)
